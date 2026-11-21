@@ -68,7 +68,7 @@ If you signed in with Apple, your data syncs via iCloud. Check that iCloud is en
 
 If your question isn't answered above, please reach out:
 
-**Email**: [rcsoftlabs@example.com]
+**Email**: [rcsoftlabs@gmail.com](mailto:rcsoftlabs@gmail.com)
 
 We aim to respond within 48 hours.
 
