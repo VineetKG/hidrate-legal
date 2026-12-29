@@ -1,6 +1,6 @@
 # Hidrate Privacy Policy
 
-**Last Updated: March 2026**
+**Last Updated: December 2026**
 
 Hidrate ("we", "our", or "the app") is a hydration tracking application. This Privacy Policy explains how we collect, use, and protect your information.
 
@@ -24,6 +24,9 @@ Hidrate is not a medical device and is not intended to diagnose, treat, cure, or
 
 ### Usage Data
 - Hydration history, streaks, achievements, and app preferences stored locally and synced via iCloud
+
+### Reports
+- If you report someone, we receive your reason and note, your share code, their name and share code, and the recent nudges and replies they sent you. We use this only to review the report and enforce the community rules.
 
 ---
 
@@ -52,7 +55,8 @@ We do not operate external servers. Your data remains within the Apple ecosystem
 If you use social features:
 - Your display name, share code, hydration progress, streak, and level may be visible to friends you connect with
 - Friend connections require mutual consent via share codes or friend requests
-- You can remove friends at any time
+- You can remove friends at any time, and block or report other people
+- Reports are stored in the app's CloudKit database, where only you and our moderator can read them. To ask us to delete a report you filed, contact support
 
 ---
 
