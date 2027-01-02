@@ -1,6 +1,9 @@
 # Hidrate Privacy Policy
 
-**Last Updated: December 2026**
+**Last Updated: January 2027**
+
+> **We do not share your data with any third-party analytics, advertising, or data brokers.**
+> Other people see a small profile only if you sign in for friends, leaderboards and duels. Your individual drinks and your history stay private.
 
 Hidrate ("we", "our", or "the app") is a hydration tracking application. This Privacy Policy explains how we collect, use, and protect your information.
 
@@ -20,7 +23,7 @@ Hidrate is not a medical device and is not intended to diagnose, treat, cure, or
 
 ### Health & Fitness Data
 - **Water Intake**: Hydration logs you manually enter
-- **HealthKit Data**: With your permission, we read and write water intake data to Apple Health
+- **HealthKit Data**: With your permission, we read and write water intake in Apple Health, and read workouts and the energy they burned to suggest drinking after exercise
 
 ### Usage Data
 - Hydration history, streaks, achievements, and app preferences stored locally and synced via iCloud
@@ -33,7 +36,7 @@ Hidrate is not a medical device and is not intended to diagnose, treat, cure, or
 ## How We Use Your Information
 
 - To track and display your hydration progress
-- To calculate personalized daily hydration goals
+- To suggest a daily goal from your last 7 days, worked out on your device. You set the goal yourself, and the suggestion is optional
 - To sync your data across your Apple devices via iCloud
 - To enable social features (friend connections, leaderboards, nudges)
 - To send hydration reminders (with your permission)
@@ -42,19 +45,23 @@ Hidrate is not a medical device and is not intended to diagnose, treat, cure, or
 
 ## Data Storage & Sync
 
-All your data is stored:
-- **Locally** on your device using SwiftData
-- **In your personal iCloud account** via CloudKit (if signed in)
+**Private to you.** Every drink you log, your history, achievements and settings are stored on your device. If you are signed in to iCloud, they also sync through your own private iCloud account, which we cannot read.
 
-We do not operate external servers. Your data remains within the Apple ecosystem under your Apple ID.
+**Shared, only if you use Sign in with Apple.** Friends, leaderboards and duels need a small profile that other people's phones can reach. It is kept in the app's shared database on Apple's CloudKit, which we administer. It holds:
+- Your display name and share code
+- Today's total and your daily goal. The total can include water read from Apple Health, if you allow that
+- Your streak, level, XP and chosen badge
+- The share codes of duels you are in
+
+Your individual drinks and your history are never part of it. We run no servers of our own.
 
 ---
 
 ## Social Features
 
-If you use social features:
-- Your display name, share code, hydration progress, streak, and level may be visible to friends you connect with
-- Friend connections require mutual consent via share codes or friend requests
+If you use Sign in with Apple:
+- Other Hidrate users can find your profile by your share code, or by searching for your display name. Pick a name you are happy for strangers to see
+- Friend requests, nudges, replies, and duel invitations and results are also passed through the shared database
 - You can remove friends at any time, and block or report other people
 - Reports are stored in the app's CloudKit database, where only you and our moderator can read them. To ask us to delete a report you filed, contact support
 
@@ -67,15 +74,6 @@ We use only Apple services:
 - **Apple CloudKit** - Data sync and social features
 - **Apple Push Notifications** - Reminders and friend notifications
 - **Apple Sign In** - Authentication
-- **Apple StoreKit** - In-app purchases
-
-**We do not share your data with any third-party analytics, advertising, or data brokers.**
-
----
-
-## In-App Purchases
-
-Premium features are available via in-app purchase. Purchase history is managed by Apple and subject to Apple's privacy policy.
 
 ---
 
@@ -83,8 +81,15 @@ Premium features are available via in-app purchase. Purchase history is managed 
 
 Your data is retained as long as you use the app. You can delete your data at any time by:
 - Deleting entries within the app
+- Using Delete Account in Settings, which also removes your shared profile
 - Removing the app from your device
 - Managing iCloud storage in iOS Settings
+
+---
+
+## Our Website
+
+Our website sets no cookies and has no analytics or tracking. Our host, Cloudflare, handles the technical details of each visit, such as IP addresses, to deliver and protect the site.
 
 ---
 
@@ -106,6 +111,3 @@ If you have questions about this Privacy Policy, contact us at:
 
 **Email**: [rcsoftlabs@gmail.com]
 
----
-
-*This policy is effective as of March 2026.*
